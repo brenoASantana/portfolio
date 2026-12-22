@@ -1,3 +1,10 @@
+# [1.5.0](https://github.com/brenoASantana/portfolio/compare/portfolio-v1.4.0...portfolio-v1.5.0) (2026-12-22)
+
+
+### Features
+
+* version 2 ([d9b95e7](https://github.com/brenoASantana/portfolio/commit/d9b95e7a7652381fd6c87d0c42631ea368203e12))
+
 # [1.4.0](https://github.com/brenoASantana/portfolio/compare/portfolio-v1.3.0...portfolio-v1.4.0) (2026-12-22)
 
 
