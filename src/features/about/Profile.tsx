@@ -28,16 +28,11 @@ const Profile: React.FC = () => {
         <p className={styles.title}>{t("profile.title")}</p>
         <p className={styles.subtitle}>{t("profile.subtitle")}</p>
         <div className={styles.cta}>
-          <a href="#contact" className={styles.ctaButton}>
-            {t("profile.cta")}
+          <a href="#games" className={styles.ctaButton}>
+            {t("profile.viewProjects")}
           </a>
-          <a
-            href="https://linkedin.com/in/brenoasantana"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.ctaButtonSecondary}
-          >
-            {t("profile.viewLinkedIn")}
+          <a href="#contact" className={styles.ctaButtonSecondary}>
+            {t("profile.cta")}
           </a>
         </div>
       </div>

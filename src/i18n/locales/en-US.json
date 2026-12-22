@@ -2,7 +2,7 @@
   "nav": {
     "home": "Home",
     "about": "About",
-    "skills": "Skills",
+    "skills": "Technologies",
     "experience": "Experience",
     "education": "Education",
     "projects": "Projects",
@@ -10,26 +10,23 @@
     "ongoing": "Ongoing",
     "participations": "Participations",
     "recommendations": "Recommendations",
-    "games": "Games & Game Dev",
-    "game": "Game",
+    "games": "Projects",
     "contact": "Contact"
   },
   "profile": {
     "greeting": "Hello, I'm",
-    "title": "Full Stack Developer | React | JavaScript | Java | PostgreSQL",
-    "subtitle": "Computer Science | Backend Specialist | Game Developer",
+    "title": "Full Stack Developer",
+    "subtitle": "Computer Science · Web & Game Development",
     "cta": "Let's Talk",
-    "viewLinkedIn": "View LinkedIn"
+    "viewProjects": "View projects"
   },
   "about": {
     "title": "About Me",
-    "paragraph1": "I am a Full Stack Developer with a passion for building robust, scalable systems. I specialize in backend development with a strong foundation in object-relational databases and version control, but I'm equally proficient in frontend technologies like React and modern JavaScript.",
-    "paragraph2": "Beyond code, I'm passionate about games and music—they've shaped how I approach problem-solving and attention to detail. I believe in continuous learning and staying updated with industry trends, always seeking new challenges and opportunities to expand my expertise.",
-    "paragraph3": "My technical toolkit includes Java, React, JavaScript, PostgreSQL, Git, and more. I thrive in collaborative environments and enjoy contributing to meaningful projects that solve real problems.",
-    "paragraph4": "I'm always open to collaboration, interesting projects, or a conversation about tech. Feel free to reach out!"
+    "paragraph1": "I build web applications, APIs, and business systems, with experience in React/TypeScript, Go, and Java.",
+    "paragraph2": "I also make games—from C/Raylib demos to 3D web projects and collaborative work at GameLab UERJ. I'm especially interested in systems, experimentation, and playtesting."
   },
   "skills": {
-    "title": "Skills"
+    "title": "Technical focus"
   },
   "education": {
     "title": "Education",
@@ -63,28 +60,20 @@
       "description": "Development of features for the Backstage Content platform using React.js and JavaScript. Contributing to content management solutions with modern frontend technologies in a collaborative environment.",
       "junior": {
         "role": "Junior Developer",
-        "description": "Development of solutions for corporate environments, focusing on web applications, APIs, and cross-team collaboration."
+        "description": "Development of web applications and APIs in collaboration with product teams."
       },
       "intern": {
         "role": "Dev Intern | Backstage Content",
-        "description": "Development of features for the Backstage Content platform using React.js and JavaScript in a collaborative environment."
+        "description": "Development of React and JavaScript features for the Backstage Content platform."
       }
     },
     "ducke": {
       "role": "Technology Consultant",
-      "description": "Implementation of features in the iDempiere ERP system using Java; improvement and maintenance of existing applications; technical documentation; and client requirement alignment meetings."
+      "description": "iDempiere customization and maintenance with Java, technical documentation, and client requirement alignment."
     },
     "entregue": {
       "role": "Software Development Intern",
-      "description": "Development and improvement of the iDempiere ERP system for business management. Responsibilities: Backend Development (Java), Database management (PostgreSQL), Version control (Git), and feature implementation."
-    },
-    "stacks": {
-      "frontend": "Frontend",
-      "backend": "Backend",
-      "database": "Database",
-      "infrastructure": "Infrastructure",
-      "tools": "Tools",
-      "methodologies": "Methodologies"
+      "description": "Development and maintenance of iDempiere with Java, PostgreSQL, and Git."
     },
     "periods": {
       "globoJunior": "Feb 2026 - present",
@@ -166,22 +155,14 @@
         "id": "project-1",
         "title": "Project Name 1",
         "description": "Detailed project description, technologies used and goals achieved.",
-        "tags": [
-          "React",
-          "Node.js",
-          "MongoDB"
-        ],
+        "tags": ["React", "Node.js", "MongoDB"],
         "github": "https://github.com/brenoASantana/project-1"
       },
       {
         "id": "project-2",
         "title": "Project Name 2",
         "description": "Detailed project description, technologies used and goals achieved.",
-        "tags": [
-          "Java",
-          "Spring Boot",
-          "PostgreSQL"
-        ],
+        "tags": ["Java", "Spring Boot", "PostgreSQL"],
         "github": "https://github.com/brenoASantana/project-2",
         "demo": "https://project2-demo.com"
       }
@@ -214,7 +195,7 @@
     "nowPlaying": "NOW PLAYING",
     "notPlaying": "I'm not listening to anything right now :(",
     "notPlayingHint": "That's why there's no info being displayed here!",
-    "favoritePlaylist": "My Current Favorite Playlist"
+    "unavailable": "Spotify is unavailable right now."
   },
   "games": {
     "title": "Games & Game Dev",

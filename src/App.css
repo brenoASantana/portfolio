@@ -141,17 +141,6 @@ section {
   z-index: 1;
 }
 
-#spotify-section {
-  padding: 3rem 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-#spotify-section iframe {
-  max-width: 100%;
-}
-
 #contact {
   display: flex;
   flex-direction: column;
@@ -327,10 +316,6 @@ body {
     padding: 3rem 0;
   }
 
-  #spotify-section {
-    padding: 2rem 0;
-  }
-
   nav {
     padding: 1rem;
     gap: 0.5rem;
@@ -387,10 +372,6 @@ body {
     padding: 2rem 0;
   }
 
-  #spotify-section {
-    padding: 1.5rem 0;
-  }
-
   nav {
     padding: 0.75rem 0.5rem;
     gap: 0.35rem;
@@ -421,10 +402,6 @@ body {
 @media (max-width: 360px) {
   main {
     padding: 0 0.5rem;
-  }
-
-  #spotify-section {
-    padding: 1rem 0;
   }
 
   nav a,

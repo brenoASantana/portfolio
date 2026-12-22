@@ -14,16 +14,27 @@ interface SpotifyTrack {
   duration: number;
 }
 
+const notPlayingTrack: SpotifyTrack = {
+  song: "",
+  artist: "",
+  album: "",
+  albumArt: "",
+  progress: 0,
+  duration: 1,
+};
+
 const SpotifyNowPlaying: React.FC = () => {
   const { t } = useTranslation();
   const [nowPlaying, setNowPlaying] = useState<SpotifyTrack | null>(null);
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [isOpen, setIsOpen] = useState<boolean>(false);
+  const [hasError, setHasError] = useState<boolean>(false);
 
   useEffect(() => {
     const fetchNowPlaying = async (): Promise<void> => {
       try {
         const data = await getNowPlaying();
+        setHasError(false);
 
         if (data.isPlaying) {
           setNowPlaying({
@@ -37,37 +48,21 @@ const SpotifyNowPlaying: React.FC = () => {
           });
           setIsPlaying(true);
         } else {
-          // Fallback to mock data when not playing
-          setNowPlaying({
-            song: "Not Playing",
-            artist: "Spotify",
-            album: "No music playing",
-            albumArt: "https://via.placeholder.com/100/8000b3/c200fb?text=OFF",
-            progress: 0,
-            duration: 240000,
-          });
+          setNowPlaying(notPlayingTrack);
           setIsPlaying(false);
         }
       } catch (error) {
         console.error("Error fetching Spotify data:", error);
-        // Fallback to mock data on error
-        setNowPlaying({
-          song: "Cyberpunk Dreams",
-          artist: "Neon Synthwave",
-          album: "Digital Horizons",
-          albumArt: "https://via.placeholder.com/100/8000b3/c200fb?text=NOW",
-          progress: 0,
-          duration: 240000,
-        });
-        setIsPlaying(true);
+        setNowPlaying(notPlayingTrack);
+        setIsPlaying(false);
+        setHasError(true);
       }
     };
 
     // Fetch now
     fetchNowPlaying();
 
-    // Update every 5 seconds
-    const interval = setInterval(fetchNowPlaying, 5000);
+    const interval = setInterval(fetchNowPlaying, 30000);
 
     return () => clearInterval(interval);
   }, []);
@@ -177,12 +172,13 @@ const SpotifyNowPlaying: React.FC = () => {
                 </svg>
               </div>
               <p className={styles.notPlayingText}>
-                {t("spotify.notPlaying") || "Nenhuma música tocando no momento"}
+                {hasError ? t("spotify.unavailable") : t("spotify.notPlaying")}
               </p>
-              <p className={styles.notPlayingHint}>
-                {t("spotify.notPlayingHint") ||
-                  "Abra o Spotify e comece a ouvir!"}
-              </p>
+              {!hasError && (
+                <p className={styles.notPlayingHint}>
+                  {t("spotify.notPlayingHint")}
+                </p>
+              )}
             </div>
           )}
 

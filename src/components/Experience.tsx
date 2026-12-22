@@ -66,29 +66,13 @@ const Experience: React.FC = () => {
                   {exp.descriptionKey
                     ? t(exp.descriptionKey)
                     : exp.description ||
-                    t(`experience.${translationKey}.description`)}
+                      t(`experience.${translationKey}.description`)}
                 </p>
                 {(exp.periodKey || exp.period) && (
                   <p className={styles.period}>
                     {exp.periodKey ? t(exp.periodKey) : exp.period}
                   </p>
                 )}
-                <div className={styles.techGroups}>
-                  {Object.entries(exp.stacks).map(([groupName, tags]) => (
-                    <div key={groupName} className={styles.group}>
-                      <h4>
-                        {t(`experience.stacks.${groupName.toLowerCase()}`)}
-                      </h4>
-                      <ul className={styles.tags}>
-                        {(tags as string[]).map((tag) => (
-                          <li key={tag} className={styles.tag}>
-                            {tag}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
               </div>
             </article>
           );
