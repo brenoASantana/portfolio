@@ -1,3 +1,10 @@
+# [1.4.0](https://github.com/brenoASantana/portfolio/compare/portfolio-v1.3.0...portfolio-v1.4.0) (2026-12-22)
+
+
+### Features
+
+* adicionar seção de jogos ao perfil, incluindo componentes, estilos e traduções ([1ca5fed](https://github.com/brenoASantana/portfolio/commit/1ca5fed4583a20ead3302eb66988169a9addd221))
+
 # [1.3.0](https://github.com/brenoASantana/portfolio/compare/portfolio-v1.2.0...portfolio-v1.3.0) (2026-09-10)
 
 
