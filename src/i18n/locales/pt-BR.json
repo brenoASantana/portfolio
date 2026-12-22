@@ -10,6 +10,7 @@
     "ongoing": "Em Andamento",
     "participations": "Participações",
     "recommendations": "Recomendações",
+    "games": "Jogos & Game Dev",
     "game": "Jogo",
     "contact": "Contato"
   },
@@ -214,6 +215,93 @@
     "notPlaying": "Não estou ouvindo nada no momento :(",
     "notPlayingHint": "Por isso não há informações sendo exibidas aqui!",
     "favoritePlaylist": "Minha Playlist Favorita do Momento"
+  },
+  "games": {
+    "title": "Jogos & Game Dev",
+    "intro": "Projetos autorais e experiências colaborativas em desenvolvimento de jogos.",
+    "featured": "DESTAQUE",
+    "detailsLabel": "Ver detalhes técnicos",
+    "architectureLabel": "Arquitetura",
+    "highlightsLabel": "Destaques técnicos",
+    "contributionLabel": "Contribuições",
+    "stackLabel": "Tecnologias utilizadas",
+    "actions": {
+      "play": "Jogar",
+      "source": "Código-fonte / Issues",
+      "soundtrack": "Trilha sonora",
+      "github": "GitHub",
+      "playBeta": "Jogar Beta (itch.io)"
+    },
+    "categories": {
+      "authorialOpenSource": "Autoral • Open Source",
+      "authorial": "Autoral",
+      "gameLab": "GameLab UERJ"
+    },
+    "lab": {
+      "title": "GameLab UERJ · Gestão, Playtesting & QA",
+      "description": "Atuação na coordenação do ecossistema do laboratório, organização de sessões abertas de playtest e triagem técnica de issues para apoiar os ciclos de melhoria dos jogos.",
+      "titles": "Apoio aos títulos Ciclo Infinito, Mexidão e Cipher Protocol."
+    },
+    "items": {
+      "bastidores": {
+        "title": "Bastidores",
+        "genre": "Terror psicológico e espaços liminares",
+        "platform": "Web · 60 FPS+",
+        "status": "Jogável no navegador",
+        "summary": "Jogo web 3D de terror psicológico inspirado no universo das Backrooms, em que cada sessão (\"noclip\") gera um complexo único e imprevisível.",
+        "architecture": "Aplicação Next.js/React com cena 3D construída em React Three Fiber e Three.js sobre WebGL. A geração do cenário, o estado com Zustand e o HUD imperativo são integrados à experiência; Howler.js controla o áudio.",
+        "highlights": {
+          "procedural": "Geração procedural topológica com algoritmos de Backtracking e poda reversa (Pruning), transformando becos sem saída em armadilhas de escuridão.",
+          "rendering": "Renderização 3D otimizada via React Three Fiber (WebGL) com InstancedMesh, desenhando milhares de blocos em uma única draw call.",
+          "madnessEngine": "Madness Engine e HUD imperativo com manipulação direta no DOM (zero re-renders no React), distorcendo câmera e ritmo visual conforme o pânico aumenta.",
+          "pointerLock": "Captura nativa de cursor via Pointer Lock API logo após o tutorial.",
+          "soundtrack": "Trilha sonora original composta por Elias Ledger."
+        },
+        "contribution": "Projeto autoral com implementação da geração procedural, renderização 3D, Madness Engine, HUD, controles e integração de áudio.",
+        "coverAlt": "Cena de terror liminar do jogo Bastidores"
+      },
+      "quemEh": {
+        "title": "Quem É",
+        "genre": "Jogo social multiplayer de perguntas e adivinhação",
+        "platform": "Web",
+        "status": "Código disponível (GitHub)",
+        "summary": "Jogo web multiplayer de perguntas aleatórias e adivinhação de respostas, criado para praticar React.js e Go (Golang) e validado com colegas de equipe como dinâmica de integração.",
+        "architecture": "Arquitetura client-server em tempo real: cliente em React.js e servidor em Go, com troca de eventos por WebSockets. Os avatares personalizados são gerados no cliente com DiceBear.",
+        "highlights": {
+          "realtime": "Arquitetura client-server em tempo real integrando front-end em React.js e back-end em Go com WebSockets.",
+          "avatars": "Geração dinâmica de avatares personalizados com a biblioteca DiceBear a partir do hashcode do nome do jogador."
+        },
+        "contribution": "Jogo autoral desenvolvido para praticar React.js e Go, incluindo comunicação em tempo real por WebSockets e avatares DiceBear.",
+        "coverAlt": "Tela do jogo social multiplayer Quem É"
+      },
+      "historiasMalContadas": {
+        "title": "Histórias Mal Contadas",
+        "genre": "Narrativo em texto",
+        "platform": "Desktop · C",
+        "status": "Demo disponível (GitHub)",
+        "summary": "Demo de jogo narrativo em texto construída diretamente em C utilizando a biblioteca gráfica Raylib.",
+        "architecture": "Aplicação desktop em C com renderização gráfica e entrada gerenciadas pela biblioteca Raylib.",
+        "highlights": {
+          "raylib": "Estruturação de fluxo narrativo e renderização leve em C puro com Raylib."
+        },
+        "contribution": "Demo narrativa implementada em C com Raylib, estruturando o fluxo da história e sua renderização.",
+        "coverAlt": "Arte de capa da demo Histórias Mal Contadas"
+      },
+      "lootAndLunch": {
+        "title": "Loot & Lunch",
+        "genre": "Jogo experimental",
+        "platform": "Godot 4",
+        "status": "Beta jogável (itch.io)",
+        "summary": "Jogo desenvolvido colaborativamente no GameLab UERJ em Godot 4, testado com usuários reais em sessão aberta na Semana de Engenharia da UERJ.",
+        "architecture": "Projeto colaborativo em Godot 4, com sistemas de gameplay, interface, missões, áudio e interação com NPC implementados em GDScript.",
+        "highlights": {
+          "systems": "Desenvolvimento e revisão de sistemas em GDScript: inventário, gerenciador de missões, crossfade de áudio, menus (opções e pausa) e cena de interação com NPC.",
+          "playtest": "Organização e condução do protocolo de playtest aberto na XII Semana de Engenharia da UERJ e estruturação técnica de issues pós-teste."
+        },
+        "contribution": "Desenvolvimento e revisão dos sistemas citados, além da organização e condução do playtest aberto e da triagem técnica das issues pós-teste.",
+        "coverAlt": "Cena do jogo experimental Loot & Lunch"
+      }
+    }
   },
   "rpg": {
     "title": "STATUS DO DESENVOLVEDOR",

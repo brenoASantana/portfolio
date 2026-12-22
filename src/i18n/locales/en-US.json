@@ -10,6 +10,7 @@
     "ongoing": "Ongoing",
     "participations": "Participations",
     "recommendations": "Recommendations",
+    "games": "Games & Game Dev",
     "game": "Game",
     "contact": "Contact"
   },
@@ -214,6 +215,93 @@
     "notPlaying": "I'm not listening to anything right now :(",
     "notPlayingHint": "That's why there's no info being displayed here!",
     "favoritePlaylist": "My Current Favorite Playlist"
+  },
+  "games": {
+    "title": "Games & Game Dev",
+    "intro": "Authorial projects and collaborative experiences in game development.",
+    "featured": "FEATURED",
+    "detailsLabel": "View technical details",
+    "architectureLabel": "Architecture",
+    "highlightsLabel": "Technical highlights",
+    "contributionLabel": "Contributions",
+    "stackLabel": "Technologies used",
+    "actions": {
+      "play": "Play",
+      "source": "Source / Issues",
+      "soundtrack": "Soundtrack",
+      "github": "GitHub",
+      "playBeta": "Play Beta (itch.io)"
+    },
+    "categories": {
+      "authorialOpenSource": "Authorial • Open Source",
+      "authorial": "Authorial",
+      "gameLab": "GameLab UERJ"
+    },
+    "lab": {
+      "title": "GameLab UERJ · Coordination, Playtesting & QA",
+      "description": "Contributed to coordinating the lab ecosystem, organizing open playtest sessions, and technically triaging issues to support game improvement cycles.",
+      "titles": "Supported the titles Ciclo Infinito, Mexidão, and Cipher Protocol."
+    },
+    "items": {
+      "bastidores": {
+        "title": "Bastidores",
+        "genre": "Psychological horror and liminal spaces",
+        "platform": "Web · 60 FPS+",
+        "status": "Playable in browser",
+        "summary": "A 3D psychological horror web game inspired by the Backrooms universe, where every session (\"noclip\") generates a unique and unpredictable complex.",
+        "architecture": "A Next.js/React application with a 3D scene built using React Three Fiber and Three.js on WebGL. Procedural environment generation, Zustand state, and the imperative HUD are integrated into the experience; Howler.js handles audio.",
+        "highlights": {
+          "procedural": "Topological procedural generation using Backtracking and reverse pruning algorithms, turning dead ends into traps of darkness.",
+          "rendering": "Optimized 3D rendering with React Three Fiber (WebGL) and InstancedMesh, drawing thousands of blocks in a single draw call.",
+          "madnessEngine": "Madness Engine and imperative HUD with direct DOM manipulation (zero React re-renders), distorting the camera and visual rhythm as panic rises.",
+          "pointerLock": "Native cursor capture through the Pointer Lock API immediately after the tutorial.",
+          "soundtrack": "Original soundtrack composed by Elias Ledger."
+        },
+        "contribution": "Authorial project implementing procedural generation, 3D rendering, the Madness Engine, HUD, controls, and audio integration.",
+        "coverAlt": "Liminal horror scene from the game Bastidores"
+      },
+      "quemEh": {
+        "title": "Quem É",
+        "genre": "Social multiplayer question and guessing game",
+        "platform": "Web",
+        "status": "Source available (GitHub)",
+        "summary": "A multiplayer web game with random questions and answer guessing, created to practice React.js and Go (Golang) and validated with teammates as a team-building activity.",
+        "architecture": "Real-time client-server architecture: a React.js client and a Go server exchanging events through WebSockets. Custom avatars are generated on the client with DiceBear.",
+        "highlights": {
+          "realtime": "Real-time client-server architecture integrating a React.js frontend and a Go backend with WebSockets.",
+          "avatars": "Dynamic custom avatar generation with DiceBear based on a hashcode of the player's name."
+        },
+        "contribution": "Authorial game developed to practice React.js and Go, including real-time communication with WebSockets and DiceBear avatars.",
+        "coverAlt": "Quem É social multiplayer game screen"
+      },
+      "historiasMalContadas": {
+        "title": "Histórias Mal Contadas",
+        "genre": "Text-based narrative",
+        "platform": "Desktop · C",
+        "status": "Demo available (GitHub)",
+        "summary": "A text-based narrative game demo built directly in C using the Raylib graphics library.",
+        "architecture": "A desktop application in C, with graphics rendering and input handled by the Raylib library.",
+        "highlights": {
+          "raylib": "Narrative flow structure and lightweight rendering in pure C with Raylib."
+        },
+        "contribution": "Narrative demo implemented in C with Raylib, structuring the story flow and its rendering.",
+        "coverAlt": "Cover art for the Histórias Mal Contadas demo"
+      },
+      "lootAndLunch": {
+        "title": "Loot & Lunch",
+        "genre": "Experimental game",
+        "platform": "Godot 4",
+        "status": "Playable beta (itch.io)",
+        "summary": "A game collaboratively developed at GameLab UERJ in Godot 4 and tested with real users in an open session during UERJ Engineering Week.",
+        "architecture": "A collaborative Godot 4 project with gameplay, interface, mission, audio, and NPC interaction systems implemented in GDScript.",
+        "highlights": {
+          "systems": "Developed and reviewed GDScript systems: inventory, mission manager, audio crossfade, options and pause menus, and an NPC interaction scene.",
+          "playtest": "Organized and ran the open playtest protocol at the XII UERJ Engineering Week and technically structured post-test issues."
+        },
+        "contribution": "Developed and reviewed the listed systems, and organized and ran the open playtest and technical triage of post-test issues.",
+        "coverAlt": "Scene from the experimental game Loot & Lunch"
+      }
+    }
   },
   "rpg": {
     "title": "DEVELOPER STATUS",

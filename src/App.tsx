@@ -5,6 +5,7 @@ import "./App.css";
 import About from "./components/About";
 import Education from "./components/Education";
 import Experience from "./components/Experience";
+import Games from "./components/Games";
 import Skills from "./components/Skills";
 import Footer from "./components/layout/Footer";
 import RPGDashboard from "./components/layout/RPGDashboard";
@@ -108,6 +109,13 @@ const App: React.FC = () => {
         <button
           type="button"
           className="navLink"
+          onClick={() => handleNavClick("#games")}
+        >
+          {t("nav.games")}
+        </button>
+        <button
+          type="button"
+          className="navLink"
           onClick={() => handleNavClick("#game")}
         >
           {t("nav.game") || "Game"}
@@ -177,6 +185,8 @@ const App: React.FC = () => {
         <Experience />
 
         <Education />
+
+        <Games />
 
         {/* Pixel Snake Game */}
         <section id="game">

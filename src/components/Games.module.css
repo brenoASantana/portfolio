@@ -1,0 +1,438 @@
+.gamesSection {
+  max-width: 1200px;
+  margin: 4rem auto;
+}
+
+.sectionHeader {
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.sectionHeader h2 {
+  position: relative;
+  margin-bottom: 2rem;
+  font-family: "Press Start 2P", monospace;
+  font-size: 1.5rem;
+  color: var(--accent-primary);
+  text-shadow: 0 0 20px var(--accent-primary);
+}
+
+.sectionHeader h2::after {
+  position: absolute;
+  bottom: -0.75rem;
+  left: 50%;
+  width: 80px;
+  height: 3px;
+  background: var(--accent-primary);
+  box-shadow: 0 0 10px var(--accent-primary);
+  content: "";
+  transform: translateX(-50%);
+}
+
+.sectionHeader p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+}
+
+.gamesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.gameCard {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--bg-secondary);
+  border: 1px solid rgba(0, 255, 65, 0.22);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.gameCard:hover {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 22px rgba(194, 0, 251, 0.25);
+  transform: translateY(-3px);
+}
+
+.featuredCard {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(260px, 0.85fr) minmax(0, 1.15fr);
+  border: 2px solid var(--accent-primary);
+  box-shadow:
+    0 0 24px rgba(194, 0, 251, 0.25),
+    inset 0 0 14px rgba(194, 0, 251, 0.04);
+}
+
+.cover {
+  position: relative;
+  min-height: 220px;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(0, 255, 65, 0.12), transparent 55%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(194, 0, 251, 0.08) 0,
+      rgba(194, 0, 251, 0.08) 1px,
+      transparent 1px,
+      transparent 5px
+    ),
+    var(--bg-tertiary);
+}
+
+.cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+}
+
+.featuredCard .cover,
+.featuredCard .cover img {
+  min-height: 100%;
+}
+
+.coverFallback[data-game="bastidores"] {
+  background:
+    radial-gradient(ellipse at 68% 42%, rgba(194, 0, 251, 0.28), transparent 42%),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0,
+      transparent 32px,
+      rgba(0, 255, 65, 0.09) 33px,
+      transparent 34px
+    ),
+    var(--bg-primary);
+}
+
+.coverFallback[data-game="quem-e"] {
+  background:
+    radial-gradient(circle at 50% 45%, rgba(0, 255, 255, 0.2), transparent 42%),
+    var(--bg-tertiary);
+}
+
+.coverFallback[data-game="historias-mal-contadas"] {
+  background:
+    linear-gradient(135deg, rgba(194, 0, 251, 0.18), transparent 60%),
+    var(--bg-primary);
+}
+
+.coverFallback[data-game="loot-and-lunch"] {
+  background:
+    radial-gradient(ellipse at 40% 55%, rgba(0, 255, 65, 0.17), transparent 45%),
+    var(--bg-tertiary);
+}
+
+.fallbackContent {
+  display: flex;
+  min-height: 220px;
+  height: 100%;
+  padding: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.8rem;
+  color: var(--neon-cyan);
+  font-family: "Press Start 2P", monospace;
+  font-size: 0.7rem;
+  line-height: 1.8;
+  text-align: center;
+  text-shadow: 0 0 12px rgba(0, 255, 255, 0.7);
+}
+
+.fallbackContent span {
+  color: var(--accent-primary);
+  font-size: 2.5rem;
+  text-shadow: 0 0 18px var(--accent-primary);
+}
+
+.featuredLabel {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.45rem 0.7rem;
+  background: var(--accent-primary);
+  border: 1px solid var(--accent-hover);
+  color: var(--bg-primary);
+  font-family: "Press Start 2P", monospace;
+  font-size: 0.55rem;
+  text-shadow: none;
+}
+
+.cardContent {
+  display: flex;
+  min-width: 0;
+  padding: 1.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  display: inline-flex;
+  max-width: 100%;
+  padding: 0.25rem 0.55rem;
+  align-items: center;
+  border: 1px solid;
+  font-family: "VT323", monospace;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  text-shadow: none;
+}
+
+.categoryBadge {
+  background: rgba(194, 0, 251, 0.12);
+  border-color: var(--accent-primary);
+  color: #e9a1ff;
+}
+
+.statusBadge {
+  background: rgba(0, 255, 65, 0.08);
+  border-color: rgba(0, 255, 65, 0.6);
+  color: #8dffab;
+}
+
+.platformBadge {
+  background: rgba(0, 255, 255, 0.07);
+  border-color: rgba(0, 255, 255, 0.5);
+  color: #83ffff;
+}
+
+.cardContent h3 {
+  margin: 0;
+  color: var(--white);
+  font-family: "Press Start 2P", monospace;
+  font-size: 1rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.genre {
+  margin: 0.35rem 0 0.75rem;
+  color: var(--neon-cyan);
+  font-size: 1rem;
+}
+
+.summary {
+  margin: 0 0 1rem;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.technologyList {
+  display: flex;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+}
+
+.technologyList li {
+  padding: 0.2rem 0.5rem;
+  background: var(--bg-primary);
+  border: 1px solid rgba(0, 255, 65, 0.22);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  line-height: 1.25;
+}
+
+.details {
+  width: 100%;
+  margin-top: auto;
+  border-top: 1px solid rgba(194, 0, 251, 0.32);
+  color: var(--text-secondary);
+}
+
+.details summary {
+  width: fit-content;
+  padding: 0.75rem 0;
+  color: #e9a1ff;
+  cursor: pointer;
+  font-size: 1.05rem;
+  text-shadow: 0 0 5px rgba(194, 0, 251, 0.55);
+}
+
+.details summary:hover,
+.details summary:focus-visible {
+  color: var(--white);
+}
+
+.details summary:focus-visible,
+.actions a:focus-visible {
+  outline: 2px solid var(--neon-cyan);
+  outline-offset: 3px;
+}
+
+.detailsContent {
+  padding: 0 0 0.75rem;
+}
+
+.detailsContent h4 {
+  margin: 0.65rem 0 0.25rem;
+  color: var(--neon-cyan);
+  font-size: 1rem;
+}
+
+.detailsContent p,
+.detailsContent ul {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.detailsContent ul {
+  padding-left: 1.25rem;
+}
+
+.detailsContent li + li {
+  margin-top: 0.3rem;
+}
+
+.actions {
+  display: flex;
+  width: 100%;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.actions a {
+  display: inline-flex;
+  min-height: 42px;
+  padding: 0.45rem 0.75rem;
+  align-items: center;
+  justify-content: center;
+  background: rgba(194, 0, 251, 0.1);
+  border: 1px solid var(--accent-primary);
+  color: #e9a1ff;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-align: center;
+  text-shadow: none;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.actions a:hover {
+  background: var(--accent-primary);
+  box-shadow: 0 0 12px rgba(194, 0, 251, 0.55);
+  color: var(--bg-primary);
+  animation: none;
+}
+
+.labBanner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.25rem;
+  margin-top: 2rem;
+  padding: 1.4rem 1.6rem;
+  align-items: center;
+  background: linear-gradient(110deg, rgba(0, 255, 255, 0.07), transparent 70%),
+    var(--bg-secondary);
+  border: 1px solid rgba(0, 255, 255, 0.42);
+  box-shadow: 0 0 18px rgba(0, 255, 255, 0.08);
+}
+
+.labMark {
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  place-items: center;
+  border: 2px solid var(--neon-cyan);
+  color: var(--neon-cyan);
+  font-family: "Press Start 2P", monospace;
+  font-size: 0.8rem;
+  text-shadow: 0 0 8px var(--neon-cyan);
+}
+
+.labBanner h3 {
+  margin: 0 0 0.4rem;
+  color: var(--neon-cyan);
+  font-family: "Press Start 2P", monospace;
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.labBanner p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.labBanner .labTitles {
+  margin-top: 0.4rem;
+  color: #9effb4;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 800px) {
+  .gamesGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .featuredCard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .featuredCard .cover,
+  .featuredCard .cover img {
+    min-height: 230px;
+    max-height: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gamesSection {
+    margin: 3rem 0;
+  }
+
+  .sectionHeader h2 {
+    font-size: 1.25rem;
+    line-height: 1.7;
+  }
+
+  .sectionHeader p {
+    font-size: 1rem;
+  }
+
+  .cardContent {
+    padding: 1.1rem;
+  }
+
+  .cardContent h3 {
+    font-size: 0.85rem;
+  }
+
+  .badges {
+    gap: 0.35rem;
+  }
+
+  .badge {
+    font-size: 0.82rem;
+  }
+
+  .labBanner {
+    grid-template-columns: 1fr;
+    padding: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gameCard {
+    transition: none;
+  }
+}
